@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Her Day Initiative | Every girl deserves her day</title>
+    <meta name="description" content="Her Day Initiative provides menstrual hygiene support and education so no girl misses school because of her period." />
+    <meta property="og:title" content="Her Day Initiative" />
+    <meta property="og:description" content="Every girl deserves her day — with dignity." />
+    <meta property="og:image" content="/images/hero.jpg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Hidden forms so Netlify detects them at build time -->
+    <form name="contact-form" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <input type="text" name="interest" />
+      <textarea name="message"></textarea>
+      <input name="bot-field" />
+    </form>
+    <form name="get-involved-form" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="text" name="action_type" />
+      <input type="text" name="full_name" />
+      <input type="email" name="email" />
+      <input type="tel" name="phone" />
+      <input type="text" name="location" />
+      <textarea name="details"></textarea>
+      <input name="bot-field" />
+    </form>
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
